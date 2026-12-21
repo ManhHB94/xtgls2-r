@@ -1,0 +1,18 @@
+Package: xtgls2
+Type: Package
+Title: General GLS Estimators for Large-N, Fixed-T Panel Data
+Version: 3.0.0
+Authors@R: person("Manh", "Hoang-Ba", email = "hbmanh9492@gmail.com", role = c("aut", "cre"))
+Description: Pooled, random-effects, fixed-effects (Helmert transformation) and first-difference
+    general generalized least squares estimators for panel data with a large number of panels and a
+    small number of periods (Kiefer 1980; Wooldridge 2002, 2010). The error covariance matrix is
+    unstructured or AR(1); panels may be unbalanced; standard errors can be cluster-robust; iterated
+    GLS, small-sample adjustments and weights are available. An R port of the Stata command 'xtgls2'.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports: stats
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://github.com/ManhHB94/xtgls2-r
+BugReports: https://github.com/ManhHB94/xtgls2-r/issues
